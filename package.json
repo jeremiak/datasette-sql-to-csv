@@ -1,0 +1,24 @@
+{
+  "name": "datasette-sql-to-csv",
+  "version": "1.0.0",
+  "description": "Download all of the results of a Datasette SQL query into a CSV file",
+  "main": "index.js",
+  "bin": {
+    "datasette-sql-to-csv": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["datasette"],
+  "author": "Jeremia Kimelman (https://www.jeremiak.com)",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "d3-dsv": "^3.0.1",
+    "meow": "^14.0.0",
+    "p-queue": "^9.1.0"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremiak/datasette-sql-to-csv/issues"
+  }
+}
