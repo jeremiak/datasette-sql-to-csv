@@ -7,9 +7,11 @@
     "datasette-sql-to-csv": "./index.js"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test.js"
   },
-  "keywords": ["datasette"],
+  "keywords": [
+    "datasette"
+  ],
   "author": "Jeremia Kimelman (https://www.jeremiak.com)",
   "license": "MIT",
   "type": "module",
@@ -20,5 +22,8 @@
   },
   "bugs": {
     "url": "https://github.com/jeremiak/datasette-sql-to-csv/issues"
+  },
+  "devDependencies": {
+    "undici": "^7.20.0"
   }
 }
